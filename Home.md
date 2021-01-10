@@ -6,5 +6,5 @@ some useful links: \
 [discord](https://discord.gg/ZFEDnXw)\
 [top.gg](https://top.gg/bot/748299566700560504)\
 [botlist.space](https://botlist.space/bot/748299566700560504)\
-[discord bot list](https://discord.bots.gg/bots/748299566700560504)\
+[discord bot list](https://discord.bots.gg/bots/748299566700560504)
 
