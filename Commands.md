@@ -89,3 +89,11 @@ colorlist `a!colorlist` send the list of colors in the current server if some co
 
 colorlistupdate `a!colorlistupdate` update the color list (add the recently added color and delete the deleted colors)
 
+## Music
+
+Play `a!play https://www.youtube.com/watch?v=dQw4w9WgXcQ` play a music in your current voice channel
+
+skip `a!skip` skip the current music
+
+stop `a!stop` stop playing music and leave the current channel
+
