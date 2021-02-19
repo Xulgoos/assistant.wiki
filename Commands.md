@@ -13,6 +13,15 @@ roll `a!roll 25` you pay 1000$ and win 2000$ if you guess the right number (0-25
 
 description `a!description a very mysterious person` change the description of your profile
 
+invest `a!invest 100` place money into the bank you will get 5% more money after 7 day
+
+dep `a!dep all`/`a!dep 1000` put all/1000$ into your bank this money cant be robbed 
+
+retire `a!retire all`/`a!retire 1000` retire all/1000$ off of your bank
+
+rob `a!rob @Xulgos#0001` steal 10-1000$ to the mentioned user
+
+catch `a!catch @Xulgos#0001` catch xulgos for robbing you you will get the money he robbed plus 25%
 
 ## Moderation
 move `a!move @Xulgos#0001 748299566700560504` move the mentioned user to another voice channel
@@ -97,3 +106,8 @@ skip `a!skip` skip the current music
 
 stop `a!stop` stop playing music and leave the current channel
 
+queue `a!queue` show the queue
+
+loop `a!loop` play the current song in loop
+
+join `a!join` join the voice channel
