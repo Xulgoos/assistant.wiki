@@ -111,3 +111,5 @@ queue `a!queue` show the queue
 loop `a!loop` play the current song in loop
 
 join `a!join` join the voice channel
+
+leave `a!leave` leave the current voice channel
