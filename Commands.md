@@ -113,3 +113,7 @@ loop `a!loop` play the current song in loop
 join `a!join` join the voice channel
 
 leave `a!leave` leave the current voice channel
+
+playlist `a!playlist`/`a!playlist alan walker` show all your playlists or songs of the playlist "alan walker"
+
+save `a!save public/private my play list` save the current queue into a playlist either public or private called my play list
