@@ -27,3 +27,9 @@ I'm just waiting for it...
 a horizontal rule they call this... their names aren't ceasing to amaze me so far!!
 
 *ABC*
+
+**abc**
+
+**will it become bold one may wonder**
+
+***abc abc abc***
