@@ -26,5 +26,4 @@ I'm just waiting for it...
 ***
 a horizontal rule they call this... their names aren't ceasing to amaze me so far!!
 
-# act ## like ### you own your life
-###AAA
+*ABC*
