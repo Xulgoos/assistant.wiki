@@ -24,7 +24,7 @@ All for the price of 10k of the bot's currency weekly that you can cancel anytim
 -- Link to the bot's github: https://github.com/Xulgoos/assistant/wiki
 -- Do NOT hesitate to invite the bot and test it out!!! \ https://discord.com/api/oauth2/authorize?client_id=748299566700560504&permissions=8&scope=applications.commands%20bot \
 \
-    - What're you waiting for?? Hop into our support server to see what we're all about!! (https://discord.gg/B886ZYg)\
+    - What're you waiting for?? Hop into our support server to see what we're all about!! (https://discord.gg/B886ZYg) \
 \
 some useful links: \
 [discord](https://discord.gg/ZFEDnXw)\
