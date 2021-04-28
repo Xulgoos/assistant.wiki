@@ -1,3 +1,5 @@
+### this page is being update informations of this page might not be up to date
+
 ## Economy
 daily `a!daily` give 200$ once a day
 
